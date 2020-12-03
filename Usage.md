@@ -2,7 +2,7 @@ I designed this API to be very simple, but I highly recommend using [PostMan](ht
 
 # Heroku
 
-This project is hosted on Heroku at: (coming soon)
+This project is hosted on Heroku at: https://adventofcode2020.herokuapp.com/
 
 If you want to test the raw API via PostMan or a similar client I will refer to the above link as [Base] moving forward.
 
