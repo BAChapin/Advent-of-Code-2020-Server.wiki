@@ -10,6 +10,8 @@ If you want to test the raw API via PostMan or a similar client I will refer to 
 
 I have designed the API with a basic routing scheme that follows the pattern below:
 
+### Getting Answers
+
 [Base]/day/<day #>/part1
 
 or
