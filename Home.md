@@ -6,7 +6,7 @@ I highly recommend coming up with your own solutions to Advent of Code before us
 
 ## Support
 
-Please try your hand at Advent of Code: [Web Link](https://adventofcode.com/2020)
+Please try your hand at [Advent of Code](https://adventofcode.com/2020)
 
 Please support the cause of Advent of Code making whatever donation<sup>1</sup> you can at: [Donation Link](https://adventofcode.com/2020/support)
 
@@ -14,4 +14,4 @@ Follow Eric Wastl, the creator of Advent of Code, on [Twitter](https://twitter.c
 
 Follow me on [Twitter](https://twitter.com/TheBRAngel) if that tickles your fancy.
 
-<sup>1</sup>The money donated will not go to me. The donation is made to the creator of Advent of Code, Eric Wastl.
+<sup>1</sup>_The money donated will not go to me. The donation is made to the creator of Advent of Code, Eric Wastl._
